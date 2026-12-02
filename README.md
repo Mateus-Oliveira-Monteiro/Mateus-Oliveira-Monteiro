@@ -22,7 +22,7 @@ My most recent projects involve **computer vision, machine learning, optimizatio
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🔬 [**Nuclei Segmentation AI**](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI) · [front](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI-Front) · [demo](https://nuclei-segmentation-ai-front.vercel.app) | Cell nuclei segmentation and morphometry in microscopy images | StarDist · TensorFlow · Flask · React · Azure |
+| 🔬 [**CellScan — Nuclei Segmentation AI**](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI) · [front](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI-Front) · [thesis](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI/tree/master/docs/tcc) | My undergraduate thesis: cell nuclei segmentation and morphometry in microscopy images | StarDist · TensorFlow · Flask · React · Azure |
 | 📊 [**Adult Income — classification**](https://github.com/Mateus-Oliveira-Monteiro/adult-income-classificacao) | 6 algorithms × 3 configurations, 10-fold CV, statistical tests and an imbalance study | Python · scikit-learn · imbalanced-learn |
 | 🏛️ [**Congressional expense anomalies**](https://github.com/Mateus-Oliveira-Monteiro/tp-ceap-anomalias) | Unsupervised detection of atypical expenses to prioritize audits (Brazilian Chamber of Deputies open data) | Isolation Forest · LOF · One-Class SVM |
 | 🎒 [**Knapsack Heuristics**](https://github.com/Mateus-Oliveira-Monteiro/knapsack_heuristics) | 0-1 knapsack problem with ILS, Tabu Search and a Genetic Algorithm | Python · metaheuristics |
