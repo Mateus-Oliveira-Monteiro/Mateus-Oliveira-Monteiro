@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Developer · DevOps / SRE · AI & Data</h3>
 
 <p align="center">
-  <a href="https://mateusmonteiro.dev"><img src="https://img.shields.io/badge/Portfolio-mateusmonteiro.dev-0A7E61?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://mateusmonteiro.com"><img src="https://img.shields.io/badge/Portfolio-mateusmonteiro.com-0A7E61?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/mateus-oliveira-monteiro-2144b923b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:mateusomont@gmail.com"><img src="https://img.shields.io/badge/Gmail-333?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.credly.com/users/mateus-monteiro.3491e1d8"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"></a>
